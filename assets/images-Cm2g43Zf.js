@@ -1,0 +1,1 @@
+var e=`https://image.tmdb.org/t/p/`;function t(t,n=`w342`){return t?`${e}${n}${t}`:void 0}function n(t,n=`w1280`){return t?`${e}${n}${t}`:void 0}export{t as n,n as t};

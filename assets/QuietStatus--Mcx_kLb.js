@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-DLNB9Qsn.js";var n=e(),r=t();function i({text:e,delayMs:t=600}){let[i,a]=(0,n.useState)(e);return(0,n.useEffect)(()=>{let n=setTimeout(()=>a(e),t);return()=>clearTimeout(n)},[e,t]),(0,r.jsx)(`p`,{className:`visually-hidden`,role:`status`,children:i})}export{i as t};

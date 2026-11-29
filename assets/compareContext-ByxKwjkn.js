@@ -1,0 +1,1 @@
+import{n as e}from"./jsx-runtime-DLNB9Qsn.js";var t=e();function n(e,t){return e.includes(t)?e.filter(e=>e!==t):e.length>=2?e:[...e,t]}var r=(0,t.createContext)(null);function i(){return(0,t.useContext)(r)}export{n,i as r,r as t};
